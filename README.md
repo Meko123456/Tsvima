@@ -51,7 +51,7 @@ iosApp/     SwiftUI app: URLSession fetch, the shared parser and score, native U
 The pure domain lives in `shared/commonMain` with tests in `commonTest`; everything
 platform-specific — networking, location, persistence, UI — stays in the app modules.
 
-- Gradle 9.9.4 · AGP 9.5.3 · Kotlin 2.5.0 · Compose BOM 2026.11.01
+- Gradle 9.9.4 · AGP 9.5.3 · Kotlin 2.5.0 · Compose BOM 2026.12.00
 - compileSdk 37.1 · targetSdk 37 · minSdk 26
 
 ## Build & run
